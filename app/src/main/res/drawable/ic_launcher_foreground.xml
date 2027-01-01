@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal Expressive Folder Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M24,36 C24,31.6 27.6,28 32,28 L46,28 L52,34 L76,34 C80.4,34 84,37.6 84,42 L84,72 C84,76.4 80.4,80 76,80 L32,80 C27.6,80 24,76.4 24,72 Z" />
+    <!-- Expressive Thunder Bolt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,34 L41,58 L53,58 L49,75 L67,50 L55,50 Z" />
+</vector>
